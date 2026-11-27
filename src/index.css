@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #F7F9FC;
+  --color-bg-secondary: #FFFFFF;
+  --color-text-primary: #14243A;
+  --color-text-secondary: #64748B;
+  --color-accent: #2563EB;
+  --color-accent-teal: #0F766E;
+  --color-border: #E2E8F0;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: #F7F9FC;
+    color: #14243A;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  .grid-bg {
+    background-image:
+      linear-gradient(to right, #E2E8F0 1px, transparent 1px),
+      linear-gradient(to bottom, #E2E8F0 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .text-accent { color: #2563EB; }
+  .text-accent-teal { color: #0F766E; }
+  .bg-accent { background-color: #2563EB; }
+  .bg-accent-teal { background-color: #0F766E; }
+  .border-border { border-color: #E2E8F0; }
+  .text-primary { color: #14243A; }
+  .text-secondary { color: #64748B; }
+  .bg-primary { background-color: #F7F9FC; }
+  .bg-secondary { background-color: #FFFFFF; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
